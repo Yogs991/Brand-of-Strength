@@ -1,4 +1,5 @@
 import Navbar from '../../components/Header/Header';
+import Footer from '../../components/Footer/Footer'
 import styles from './Home.module.css';
 
 const Home = ()=>{
@@ -7,15 +8,20 @@ const Home = ()=>{
         <Navbar />
         <section className={styles.homeSection}>
             <video className={styles.heroVideo} autoPlay loop muted playsInline>
-                    <source src='/images/background-video.mp4' type='video/mp4'/>
+                    <source src='/videos/background-video.mp4' type='video/mp4'/>
                     Your browser does not support the video tag
             </video>
             <div className={styles.videoOverlay}></div>
             <div className={styles.homeMain}>
-                <h1>Brand of Strength</h1>
-                <p>Testing home.jsx component</p>
+                <div className={styles.titleContainer}>
+                    <h1>Brand of Strength</h1>
+                </div>
+                <div className={styles.infoContainer}>
+                    <p>Elite Performance for Those Who Lead at the Highest Level.</p>
+                </div>
             </div>
         </section>
+        <Footer />
     </>
     )
 }
