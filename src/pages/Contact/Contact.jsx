@@ -48,7 +48,7 @@ const Contact = ()=>{
         })
         .then(
             ()=>{
-                console.log('success!');
+                alert('Successfully sent email!');
             },
         (error)=>{
             console.log('Error sending email: ', error);
@@ -69,8 +69,6 @@ const Contact = ()=>{
                         type="text"
                         placeholder="Your name"
                         name= "name"
-                        // value={name}
-                        // onChange = {(e)=> setName(e.target.value)}
                     />
                     <label>Surname</label>
                     <input
@@ -78,8 +76,6 @@ const Contact = ()=>{
                         type="text"
                         placeholder="Your surname"
                         name= "surname"
-                        // value={surname}
-                        // onChange = {(e)=> setSurname(e.target.value)}
                     />
                     <label>Email</label>
                     <input
@@ -87,8 +83,6 @@ const Contact = ()=>{
                         type="email"
                         placeholder="Your email"
                         name= "email"
-                        // value={email}
-                        // onChange= {(e)=> setEmail(e.target.value)} 
                     />
                     <label>Message</label>
                     <textarea

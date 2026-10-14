@@ -2,7 +2,7 @@ import styles from './Footer.module.css'
 
 const Footer = ()=>{
     return(
-        <footer className={styles.footerContainer}>
+        <footer>
             <div className={styles.contentContainer}>
                 <div className={styles.footerLogo}>
                     <a href="/">

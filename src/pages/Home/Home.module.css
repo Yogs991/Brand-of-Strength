@@ -34,17 +34,16 @@
 
 .titleContainer{
     margin: 10em;
-    /* background-color: red; */
     width: 100px;
     height: auto;
 }
 
-.titleContainer h1{
-    font-weight: 400;
-    font-size: 100px;
+.titleContainer img{
+    
+    width: 700px;
+    height: auto;
 }
 
 .infoContainer{
     margin: 20em;
-    /* background-color: red; */
 }

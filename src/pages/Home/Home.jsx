@@ -8,13 +8,13 @@ const Home = ()=>{
         <Navbar />
         <section className={styles.homeSection}>
             <video className={styles.heroVideo} autoPlay loop muted playsInline>
-                    <source src='/videos/background-video.mp4' type='video/mp4'/>
+                    <source src='/videos/horizontal.mp4' type='video/mp4'/>
                     Your browser does not support the video tag
             </video>
             <div className={styles.videoOverlay}></div>
             <div className={styles.homeMain}>
                 <div className={styles.titleContainer}>
-                    <h1>Brand of Strength</h1>
+                    <img src="/images/transparent.png" alt="logo" />
                 </div>
                 <div className={styles.infoContainer}>
                     <p>Elite Performance for Those Who Lead at the Highest Level.</p>
