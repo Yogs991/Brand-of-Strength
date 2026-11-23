@@ -7,15 +7,22 @@ const About = ()=>{
         <>
             <Navbar />
                 <section className={styles.aboutSection}>
-                    <div className={styles.logoDiv}>
-                        <img src="./images/logo.png" alt="logo" />
+                    <div className={styles.pic}>
+                        <img src="./images/about-me.png" alt="Ilias coach" />
                     </div>
                     <div className={styles.infoSection}>
                         <h1>About Me</h1>
-                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
-                    </div>
-                    <div className={styles.imageSection}>
-                        <img src="/images/about-me.png" alt="about me image" />
+                        <p>
+                            Yo, I am Ilias, a Strength &amp; Conditioning Coach from Greece, specializing in Weightlifting. My
+                            love to see people get stronger and enjoy working out has led me to try and combine the two
+                            with every client I’ve worked with.
+                        </p>
+                        <p>
+                            I believe that working out while necessary for a healthy and independent life, can be
+                            extremely fun when you are relaxed and doing it with the right people.
+                            So if you like to talk freely with your coach, learn to lift if you’re a beginner or want to get
+                            stronger as an advanced athlete, contact me and let’s talk!
+                        </p>
                     </div>
                 </section>
             <Footer />

@@ -2,7 +2,6 @@
 import { createBrowserRouter, RouterProvider } from 'react-router'
 import Home from './pages/Home/Home'
 import About from './pages/About/About'
-import Shop from './pages/Shop'
 import Contact from './pages/Contact/Contact'
 
 function App() {
@@ -14,7 +13,6 @@ function App() {
         {path: "/", element: <Home/>},
         {path: "/about-me", element: <About/> },
         {path: "/contact", element: <Contact/>},
-        {path: "/shop", element: <Shop/>}
       ]
     }
   ]);

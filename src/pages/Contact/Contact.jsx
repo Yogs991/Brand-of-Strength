@@ -5,41 +5,12 @@ import Navbar from '../../components/Header/Header';
 import Footer from '../../components/Footer/Footer'
 
 const Contact = ()=>{
-    /*const [name, setName] = useState('');
-    const [surname, setSurname] = useState('');
-    const [email,setEmail] = useState('');
-
-    const handleSubmit = (e)=>{
-        e.preventDefault();
-
-        const serviceId = 'service_kndykkr';
-        const templateId = 'template_qfk9svj';
-        const publicKey = '4uWOJo7T4vJQ8CjGn';
-
-        const templateParams = {
-            from_name: name,
-            from_surname: surname,
-            from_email: email,
-            to_name: 'Goy',
-        }
-        
-        emailJs.send(serviceId, templateId, templateParams, publicKey)
-            .then((response)=>{
-                console.log('Email sent successfully', response);
-                setName('');
-                setSurname('');
-                setEmail('');
-            })
-            .catch((error)=>{
-                console.error('Error sending email:', error);
-            })
-    }*/
 
     const form = useRef();
 
-    const serviceId = 'service_kndykkr';
-    const templateId = 'template_1vuk7mq';
-    const publicKey = '4uWOJo7T4vJQ8CjGn';
+    const serviceId = import.meta.env.SERVICEID;
+    const templateId = import.meta.env.TEMPLATEID;
+    const publicKey = import.meta.env.PUBLICKEY;
 
     const sendEmail = (e)=>{
         e.preventDefault();

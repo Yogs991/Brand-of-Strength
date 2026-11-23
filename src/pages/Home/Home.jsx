@@ -8,7 +8,7 @@ const Home = ()=>{
         <Navbar />
         <section className={styles.homeSection}>
             <video className={styles.heroVideo} autoPlay loop muted playsInline>
-                    <source src='/videos/horizontal.mp4' type='video/mp4'/>
+                    <source src='/videos/background-video.webm' type='video/mp4'/>
                     Your browser does not support the video tag
             </video>
             <div className={styles.videoOverlay}></div>
