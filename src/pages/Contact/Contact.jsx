@@ -8,9 +8,9 @@ const Contact = ()=>{
 
     const form = useRef();
 
-    const serviceId = import.meta.env.SERVICEID;
-    const templateId = import.meta.env.TEMPLATEID;
-    const publicKey = import.meta.env.PUBLICKEY;
+    const serviceId = import.meta.env.VITE_SERVICEID;
+    const templateId = import.meta.env.VITE_TEMPLATEID;
+    const publicKey = import.meta.env.VITE_PUBLICKEY;
 
     const sendEmail = (e)=>{
         e.preventDefault();
@@ -27,6 +27,7 @@ const Contact = ()=>{
         )
     }
 
+    console.log(serviceId, templateId, publicKey);
 
     return(
         <>
