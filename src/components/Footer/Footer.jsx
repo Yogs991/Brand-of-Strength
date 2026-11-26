@@ -16,11 +16,11 @@ const Footer = ()=>{
                 </div>
                 <div className={styles.footerColumn}>
                 <h3>Socials</h3>
-                    <a href="">
+                    <a href="https://www.instagram.com/brandofstrength/">
                         <img src="./images/instagram.png" alt="instagram" />
                         <span>Instagram</span>                            
                     </a>
-                    <a href="">
+                    <a href="https://www.etsy.com/shop/BrandOfStrength?ref=seller-platform-mcnav">
                         <img src="./images/etsy.png" alt="etsy" />
                         <span>Etsy</span>                    
                     </a>
