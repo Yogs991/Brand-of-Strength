@@ -45,7 +45,7 @@
     opacity: 1;
 }
 
-.contact input::focus, textarea::focus{
+.contact input:focus, textarea :focus{
     border-bottom-color: #111;
 }
 
