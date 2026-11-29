@@ -47,3 +47,73 @@
 .infoContainer{
     margin: 20em;
 }
+
+@media screen and (max-width: 768px){
+    .homeSection{
+        height: 100svh;
+        min-height: 500px;
+    }
+
+    .heroVideo{
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: 30% center;
+    }
+
+    .videoOverlay{
+        background: rgba(0, 0, 0, 0.5);
+    }
+
+    .homeMain{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        margin: 0 15px;
+        gap: 30px;
+    }
+
+    .titleContainer{
+        width: 100%;
+        max-width: 350px;
+        height: auto;
+        margin: 0;
+    }
+
+    .titleContainer img{
+        width: 100%;
+        max-width: 350px;
+        height: auto;
+    }
+
+    .infoContainer{
+        margin: 0;
+        width: 100%;
+        max-width: 400px;
+        font-size: 1.1rem;
+    }
+}
+
+@media screen and (max-width: 480px){
+    .homeSection{
+        min-height: 450px;
+    }
+
+    .titleContainer{
+        max-width: 480px;
+    }
+
+    .titleContainer img{
+        max-width: 280px;
+    }
+
+    .infoContainer{
+        font-size: 0.95rem;
+    }
+
+    .videoOverlay{
+        background: rgba(0, 0, 0, 0.55);
+    }
+}
