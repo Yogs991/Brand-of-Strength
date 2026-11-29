@@ -27,8 +27,6 @@ const Contact = ()=>{
         )
     }
 
-    console.log(serviceId, templateId, publicKey);
-
     return(
         <>
             <Navbar />
