@@ -5,7 +5,6 @@ import Navbar from '../../components/Header/Header';
 import Footer from '../../components/Footer/Footer'
 
 const Contact = ()=>{
-
     const form = useRef();
 
     const serviceId = import.meta.env.VITE_SERVICEID;
